@@ -1,13 +1,13 @@
-# Student Record Management System (Mini Project II)
+# Student Record Management System
 
-A menu-driven C application implementing a student database with a **singly linked list**, dynamic memory allocation, modular source files, searching, sorting, reversal and file persistence.
+A menu-driven C application implementing a student database with a singly linked list, dynamic memory allocation, modular source files, searching, sorting, reversal and file persistence.
 
-## Requirements
+# Requirements
 
 - GCC or another C compiler supporting C11
 - Terminal / command prompt
 
-## Files
+# Files
 
 - `stud_main.c` — main menu and program flow
 - `stud_add.c` — add a record and assign the smallest unused positive roll number
@@ -19,35 +19,35 @@ A menu-driven C application implementing a student database with a **singly link
 - `stud_input.c` — safe input helper functions
 - `student.h` — structure and function declarations
 
-## Compile
+# Compile
 
 Run this command from the project directory:
 
-```bash
+bash
 gcc -std=c11 -Wall -Wextra -pedantic stud_main.c stud_add.c stud_del.c stud_show.c stud_mod.c stud_save.c stud_ops.c stud_input.c -o student
-```
+
 
 On Linux/macOS, run:
 
-```bash
+bash
 ./student
-```
+
 
 On Windows (MinGW), run:
 
-```bash
+bash
 student.exe
-```
+
 
 The assignment requests the executable name `student`. The compile command creates that name on Linux/macOS. MinGW normally appends `.exe`.
 
-## Data file
+# Data file
 
 Records are loaded automatically from `student.dat` at startup. Choose `v` to save at any time, or choose `e` then `s` to save and exit. Choosing `e` then `e` exits without saving the current in-memory changes.
 
 `student.dat` is a binary data file created in the current working directory. Keep it with the executable when you want to retain records.
 
-## Features
+# Features
 
 - Add: dynamically allocates each node; chooses the smallest unused positive roll number.
 - Delete: by roll number or name; duplicate names are listed and deletion is confirmed by roll number.
@@ -59,7 +59,7 @@ Records are loaded automatically from `student.dat` at startup. Choose `v` to sa
 - Exit: save-and-exit or exit-without-saving.
 - Validation: checks non-empty names, percentage range and invalid menu/input choices.
 
-## Notes
+# Notes
 
 - Name matching is case-sensitive.
 - Percentage search uses a small floating-point tolerance.
